@@ -1,0 +1,11 @@
+# Ignore everything
+*
+
+# Allow only these files
+!Readme.md
+!ejercicio1.cpp
+!ejercicio2.cpp
+!ejercicio3.cpp
+!ejercicio4.cpp
+!ejercicio5.cpp
+!.gitignore
